@@ -10,7 +10,7 @@
 - wget, curl, unzip
 - Composer 2
 - Mysql 8
-- Node 16 + Yarn
+- Node 22 + Yarn
 
 ### Sample `bitbucket-pipelines.yml`
 
