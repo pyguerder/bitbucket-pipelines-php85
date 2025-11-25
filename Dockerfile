@@ -32,8 +32,8 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get update && \
     curl \
     gnupg \
     make \
-    php8.4-mysql php8.4-zip php8.4-xml php8.4-mbstring php8.4-curl php8.4-pdo php8.4-tokenizer php8.4-cli php8.4-imap php8.4-intl php8.4-gd php8.4-xdebug php8.4-soap php8.4-apcu php8.4-redis \
-    apache2 libapache2-mod-php8.4 \
+    php8.5-mysql php8.5-zip php8.5-xml php8.5-mbstring php8.5-curl php8.5-pdo php8.5-tokenizer php8.5-cli php8.5-imap php8.5-intl php8.5-gd php8.5-soap php8.5-apcu php8.5-redis \
+    apache2 libapache2-mod-php8.5 \
     --no-install-recommends && \
     apt-get clean -y && \
     apt-get autoremove -y && \
@@ -51,7 +51,7 @@ ENV LC_ALL     en_US.UTF-8
 RUN locale-gen en_US.UTF-8
 
 # Timezone & memory limit
-RUN echo "date.timezone=Europe/Paris" > /etc/php/8.4/cli/conf.d/date_timezone.ini && echo "memory_limit=1G" >> /etc/php/8.4/apache2/php.ini
+RUN echo "date.timezone=Europe/Paris" > /etc/php/8.5/cli/conf.d/date_timezone.ini && echo "memory_limit=1G" >> /etc/php/8.5/apache2/php.ini
 
 # Goto temporary directory.
 WORKDIR /tmp
