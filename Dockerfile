@@ -32,7 +32,7 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get update && \
     curl \
     gnupg \
     make \
-    php8.5-mysql php8.5-zip php8.5-xml php8.5-mbstring php8.5-curl php8.5-pdo php8.5-tokenizer php8.5-cli php8.5-imap php8.5-intl php8.5-gd php8.5-soap php8.5-apcu php8.5-redis \
+    php8.5-mysql php8.5-zip php8.5-xml php8.5-mbstring php8.5-curl php8.5-pdo php8.5-tokenizer php8.5-cli php8.5-imap php8.5-intl php8.5-gd php8.5-soap php8.5-apcu php8.5-redis php8.5-sqlite3 \
     apache2 libapache2-mod-php8.5 \
     --no-install-recommends && \
     apt-get clean -y && \
